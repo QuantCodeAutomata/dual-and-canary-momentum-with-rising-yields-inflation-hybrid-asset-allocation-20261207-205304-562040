@@ -1,0 +1,38 @@
+strategy,period,metric,replicated,paper,verdict
+fig15_canary_only,FS,R,0.11136808005190324,0.126,partially reproduced
+fig15_canary_only,FS,D,0.42342913154509665,0.447,reproduced
+fig15_canary_only,FS,V,0.13533232324606007,0.135,reproduced
+fig15_canary_only,FS,K25,0.0,0.0,reproduced
+fig15_canary_only,FS,UPI,0.658552771085336,0.8,partially reproduced
+fig15_canary_only,FS,SR,0.529883250193736,0.6,partially reproduced
+fig15_canary_only,FS,CF,0.1712,0.134,partially reproduced
+fig15_canary_only,FS,TOver,1.423076923076923,1.0,partially reproduced
+fig15_canary_only,FS,TrM,1.423076923076923,1.0,partially reproduced
+fig15_canary_only,P32,R,0.10444112189529542,0.124,partially reproduced
+fig15_canary_only,P32,D,0.42342913154509665,0.447,reproduced
+fig15_canary_only,P32,V,0.14462388770755658,0.145,reproduced
+fig15_canary_only,P32,K25,0.0,0.0,reproduced
+fig15_canary_only,P32,UPI,0.3891031123434408,0.6,partially reproduced
+fig15_canary_only,P32,SR,0.32133501817735594,0.4,partially reproduced
+fig15_canary_only,P32,CF,0.12467532467532468,0.081,not reproduced
+fig15_canary_only,R20,R,0.12254169255921554,0.127,reproduced
+fig15_canary_only,R20,D,0.24220046609751533,0.423,partially reproduced
+fig15_canary_only,R20,V,0.11922317417619356,0.11900000000000001,reproduced
+fig15_canary_only,R20,K25,0.007414816242026133,0.0,not reproduced
+fig15_canary_only,R20,UPI,2.111660932100531,1.04,not reproduced
+fig15_canary_only,R20,SR,0.9401738446608162,0.97,reproduced
+fig15_canary_only,R20,CF,0.24481327800829875,0.22,partially reproduced
+fig15_canary_only,R10,R,0.13571029326498274,0.133,reproduced
+fig15_canary_only,R10,D,0.19447683944468397,0.19399999999999998,reproduced
+fig15_canary_only,R10,V,0.1095413351312385,0.11,reproduced
+fig15_canary_only,R10,K25,0.049325651045668675,0.049,reproduced
+fig15_canary_only,R10,UPI,4.815614064480217,4.7,reproduced
+fig15_canary_only,R10,SR,1.1677151721108492,1.16,reproduced
+fig15_canary_only,R10,CF,0.34710743801652894,0.34700000000000003,reproduced
+fig15_canary_only,R1,R,-0.009751300923898087,-0.008,partially reproduced
+fig15_canary_only,R1,D,0.054841960829680514,0.057,reproduced
+fig15_canary_only,R1,V,0.06673003711535651,0.068,reproduced
+fig15_canary_only,R1,K25,0.0,0.0,reproduced
+fig15_canary_only,R1,UPI,-0.8775837226775293,-0.73,partially reproduced
+fig15_canary_only,R1,SR,-0.32495410300912536,-0.3,reproduced
+fig15_canary_only,R1,CF,0.8461538461538461,0.846,reproduced

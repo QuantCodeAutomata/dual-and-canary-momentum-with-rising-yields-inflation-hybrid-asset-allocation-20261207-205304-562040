@@ -1,0 +1,3 @@
+asset,live_first,first_month,proxy,live_source
+BIL,2007-05,1960-01,rolling 13-week T-bill (^IRX yield),dataloader
+TIP,2003-12,1962-01,synthetic TIPS: 7.5y nominal par bond - trailing CPI trend + CPI,yahoo

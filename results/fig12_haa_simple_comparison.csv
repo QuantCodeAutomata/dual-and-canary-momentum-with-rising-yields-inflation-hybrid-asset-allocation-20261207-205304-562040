@@ -1,0 +1,38 @@
+strategy,period,metric,replicated,paper,verdict
+fig12_haa_simple,FS,R,0.11130099205837451,0.128,partially reproduced
+fig12_haa_simple,FS,D,0.17263884869177182,0.166,reproduced
+fig12_haa_simple,FS,V,0.10551019406040364,0.109,reproduced
+fig12_haa_simple,FS,K25,0.052604732436786206,0.065,partially reproduced
+fig12_haa_simple,FS,UPI,1.562910628761526,2.02,partially reproduced
+fig12_haa_simple,FS,SR,0.6453225418311901,0.76,partially reproduced
+fig12_haa_simple,FS,CF,0.3504,0.298,partially reproduced
+fig12_haa_simple,FS,TOver,2.2115384615384617,1.84,partially reproduced
+fig12_haa_simple,FS,TrM,2.2115384615384617,1.8,partially reproduced
+fig12_haa_simple,P32,R,0.11469197387782049,0.141,partially reproduced
+fig12_haa_simple,P32,D,0.17263884869177182,0.16399999999999998,reproduced
+fig12_haa_simple,P32,V,0.11321102711085282,0.11699999999999999,reproduced
+fig12_haa_simple,P32,K25,0.05420742876510289,0.07200000000000001,partially reproduced
+fig12_haa_simple,P32,UPI,1.0427712808193017,1.66,partially reproduced
+fig12_haa_simple,P32,SR,0.4575154613419351,0.63,partially reproduced
+fig12_haa_simple,P32,CF,0.35064935064935066,0.28300000000000003,partially reproduced
+fig12_haa_simple,R20,R,0.10589686461362491,0.10800000000000001,reproduced
+fig12_haa_simple,R20,D,0.16382794775635234,0.166,reproduced
+fig12_haa_simple,R20,V,0.09205691110661589,0.094,reproduced
+fig12_haa_simple,R20,K25,0.0542897607877884,0.054000000000000006,reproduced
+fig12_haa_simple,R20,UPI,2.7153606436569966,2.73,reproduced
+fig12_haa_simple,R20,SR,1.0227999571611537,1.03,reproduced
+fig12_haa_simple,R20,CF,0.35269709543568467,0.324,reproduced
+fig12_haa_simple,R10,R,0.12713353754575207,0.125,reproduced
+fig12_haa_simple,R10,D,0.07953770806502825,0.08199999999999999,reproduced
+fig12_haa_simple,R10,V,0.09056104683031563,0.092,reproduced
+fig12_haa_simple,R10,K25,0.10308403206440861,0.1,reproduced
+fig12_haa_simple,R10,UPI,5.84549272707207,5.6,reproduced
+fig12_haa_simple,R10,SR,1.3069165514495553,1.3,reproduced
+fig12_haa_simple,R10,CF,0.38016528925619836,0.38,reproduced
+fig12_haa_simple,R1,R,-0.009751300923898087,-0.008,partially reproduced
+fig12_haa_simple,R1,D,0.054841960829680514,0.057,reproduced
+fig12_haa_simple,R1,V,0.06673003711535651,0.068,reproduced
+fig12_haa_simple,R1,K25,0.0,0.0,reproduced
+fig12_haa_simple,R1,UPI,-0.8775837226775293,-0.73,partially reproduced
+fig12_haa_simple,R1,SR,-0.32495410300912536,-0.3,reproduced
+fig12_haa_simple,R1,CF,0.8461538461538461,0.846,reproduced
