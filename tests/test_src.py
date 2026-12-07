@@ -147,3 +147,16 @@ def test_verdict_thresholds() -> None:
     assert reporting.verdict("R", 0.13, 0.10) == "partially reproduced"
     assert reporting.verdict("R", 0.20, 0.10) == "not reproduced"
     assert reporting.verdict("R", -0.05, 0.10) == "not reproduced"
+
+
+def test_tips_proxy_price_beta_scales_only_the_price_component() -> None:
+    idx = pd.period_range("2000-01", periods=80, freq="M")
+    y = pd.Series(4.0 + np.linspace(0, 1, 80), index=idx)
+    cpi = pd.Series(100.0 * 1.002 ** np.arange(80), index=idx)
+    full = proxies.tips_total_return(y, cpi, 7.5, 12, price_beta=1.0)
+    half = proxies.tips_total_return(y, cpi, 7.5, 12, price_beta=0.5)
+    carry = y.shift(1) / 100.0 / 12.0
+    price_part = proxies.par_bond_total_return(y, 7.5) - carry
+    diff = (full - half).dropna()
+    assert len(diff) > 0
+    assert np.allclose(diff, 0.5 * price_part.loc[diff.index])

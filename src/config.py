@@ -12,6 +12,7 @@ MATURITY_TLT = 25.0  # years; constant maturity of the 20y+ Treasury proxy (ETF 
 MATURITY_LQD = 10.0  # years; duration-like maturity of the investment-grade bond proxy (not specified in the paper)
 MATURITY_BND = 6.0  # years; maturity of the total-bond-market proxy (not specified in the paper)
 MATURITY_TIP = 7.5  # years; duration-like maturity of the synthetic TIPS proxy (not specified in the paper)
+TIPS_PRICE_BETA = 0.76  # sensitivity of TIPS price changes to nominal par-bond price changes; OLS on live TIP returns Dec 2003-Dec 2022 (not specified in the paper)
 EXPECTED_INFLATION_MONTHS = 60  # months of trailing CPI trend used as expected inflation in the TIPS proxy (not specified in the paper)
 
 # --- Strategy parameters common to all experiments ---

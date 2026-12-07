@@ -4,7 +4,7 @@ DBC,2006-02,1984-01,S&P GSCI price index + T-bill return (1984-),dataloader
 IEF,2002-07,1962-01,par bond on mean of 5y/10y CMT yield,dataloader
 IWM,2000-05,1987-09,Russell 2000 price index (1987-),dataloader
 SPY,1993-01,1962-01,"VFINX fund (1980-), S&P 500 price index + dividend yield 0.23 x 10y yield",dataloader
-TIP,2003-12,1962-01,synthetic TIPS: 7.5y nominal par bond - trailing CPI trend + CPI,yahoo
+TIP,2003-12,1962-01,"Vanguard Inflation-Protected Securities fund (2000-), synthetic TIPS before: scaled 7.5y nominal par-bond price change + real carry + CPI",yahoo
 TLT,2002-07,1962-01,"par bond on 30y CMT yield (1977-), 10y CMT yield before",dataloader
 VEA,2007-07,1981-09,"Vanguard Developed Markets fund (1999-), Vanguard International Growth fund (1981-)",dataloader
 VNQ,2004-09,1986-11,"Vanguard REIT fund (1996-), Fidelity Real Estate fund (1986-)",dataloader

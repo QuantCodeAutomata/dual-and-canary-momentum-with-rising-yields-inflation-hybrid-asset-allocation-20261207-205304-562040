@@ -3,4 +3,4 @@ BIL,2007-05,1960-01,rolling 13-week T-bill (^IRX yield),dataloader
 IEF,2002-07,1962-01,par bond on mean of 5y/10y CMT yield,dataloader
 QQQ,1999-03,1971-02,"Nasdaq-100 price index (1985-), Nasdaq Composite price index (1971-)",dataloader
 SPY,1993-01,1962-01,"VFINX fund (1980-), S&P 500 price index + dividend yield 0.23 x 10y yield",dataloader
-TIP,2003-12,1962-01,synthetic TIPS: 7.5y nominal par bond - trailing CPI trend + CPI,yahoo
+TIP,2003-12,1962-01,"Vanguard Inflation-Protected Securities fund (2000-), synthetic TIPS before: scaled 7.5y nominal par-bond price change + real carry + CPI",yahoo

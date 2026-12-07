@@ -1,12 +1,12 @@
 strategy,period,metric,replicated,paper,verdict
-fig2_top4_of_8,FS,R,0.1138465917986542,0.136,partially reproduced
-fig2_top4_of_8,FS,D,0.18502951269071788,0.27899999999999997,partially reproduced
-fig2_top4_of_8,FS,V,0.097652734485906,0.109,partially reproduced
-fig2_top4_of_8,FS,K25,0.046967375329971146,0.0,not reproduced
-fig2_top4_of_8,FS,UPI,1.5774098935294867,1.67,reproduced
-fig2_top4_of_8,FS,SR,0.7129182070050727,0.83,partially reproduced
+fig2_top4_of_8,FS,R,0.11384659256036644,0.136,partially reproduced
+fig2_top4_of_8,FS,D,0.1850294834171926,0.27899999999999997,partially reproduced
+fig2_top4_of_8,FS,V,0.09765272634336788,0.109,partially reproduced
+fig2_top4_of_8,FS,K25,0.04696739244096697,0.0,not reproduced
+fig2_top4_of_8,FS,UPI,1.5774099458681434,1.67,reproduced
+fig2_top4_of_8,FS,SR,0.7129182642349023,0.83,partially reproduced
 fig2_top4_of_8,FS,CF,0.08426666666666666,0.06,partially reproduced
-fig2_top4_of_8,FS,TOver,2.270355789477679,2.28,reproduced
+fig2_top4_of_8,FS,TOver,2.2703557730500457,2.28,reproduced
 fig2_top4_of_8,FS,TrM,6.0576923076923075,7.2,partially reproduced
 fig2_top4_of_8,R10,R,0.08138399221548531,0.08,reproduced
 fig2_top4_of_8,R10,D,0.11925890498806369,0.11900000000000001,reproduced
@@ -15,19 +15,19 @@ fig2_top4_of_8,R10,K25,0.05589221861308077,0.055,reproduced
 fig2_top4_of_8,R10,UPI,1.4476040673574015,1.42,reproduced
 fig2_top4_of_8,R10,SR,0.8364745630601145,0.8,reproduced
 fig2_top4_of_8,R10,CF,0.10743801652892562,0.107,reproduced
-fig2_top4_of_8,R20,R,0.11787133169706343,0.11800000000000001,reproduced
-fig2_top4_of_8,R20,D,0.11925890498806369,0.11900000000000001,reproduced
-fig2_top4_of_8,R20,V,0.10158532608255882,0.10099999999999999,reproduced
-fig2_top4_of_8,R20,K25,0.08095068895101068,0.081,reproduced
-fig2_top4_of_8,R20,UPI,2.4076250426762984,2.41,reproduced
-fig2_top4_of_8,R20,SR,1.0429146507618765,1.06,reproduced
+fig2_top4_of_8,R20,R,0.11787134790940557,0.11800000000000001,reproduced
+fig2_top4_of_8,R20,D,0.1192589049880638,0.11900000000000001,reproduced
+fig2_top4_of_8,R20,V,0.10158528445477104,0.10099999999999999,reproduced
+fig2_top4_of_8,R20,K25,0.08095070008518758,0.081,reproduced
+fig2_top4_of_8,R20,UPI,2.4076259457207176,2.41,reproduced
+fig2_top4_of_8,R20,SR,1.042915179681236,1.06,reproduced
 fig2_top4_of_8,R20,CF,0.08091286307053942,0.08,reproduced
-fig2_top4_of_8,P32,R,0.11133849114252037,0.146,partially reproduced
-fig2_top4_of_8,P32,D,0.18502951269071788,0.27899999999999997,partially reproduced
-fig2_top4_of_8,P32,V,0.09524005649436573,0.114,partially reproduced
-fig2_top4_of_8,P32,K25,0.04593265919995015,0.0,not reproduced
-fig2_top4_of_8,P32,UPI,1.0434523641082836,1.33,partially reproduced
-fig2_top4_of_8,P32,SR,0.4925911039561333,0.69,partially reproduced
+fig2_top4_of_8,P32,R,0.11133848230401755,0.146,partially reproduced
+fig2_top4_of_8,P32,D,0.1850294834171926,0.27899999999999997,partially reproduced
+fig2_top4_of_8,P32,V,0.09524007058372895,0.114,partially reproduced
+fig2_top4_of_8,P32,K25,0.04593267198033755,0.0,not reproduced
+fig2_top4_of_8,P32,UPI,1.0434520523286188,1.33,partially reproduced
+fig2_top4_of_8,P32,SR,0.49259095969513533,0.69,partially reproduced
 fig2_top4_of_8,P32,CF,0.08679653679653679,0.048,not reproduced
 fig2_top4_of_8,R1,R,-0.03147393337103488,-0.027000000000000003,partially reproduced
 fig2_top4_of_8,R1,D,0.05206091821217962,0.052000000000000005,reproduced

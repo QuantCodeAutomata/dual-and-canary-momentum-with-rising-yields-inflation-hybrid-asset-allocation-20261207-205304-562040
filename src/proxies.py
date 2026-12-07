@@ -17,7 +17,7 @@ from src import config
 YAHOO_SYMBOLS = [
     "^GSPC", "VFINX", "^NDX", "^IXIC", "^RUT", "VIVAX", "VEURX", "^N225", "VEIEX",
     "VTMGX", "VWIGX", "VGSIX", "FRESX", "^SPGSCI", "GC=F", "VWESX", "VWEHX", "VBMFX",
-    "^IRX",
+    "^IRX", "VIPSX",
 ]
 
 
@@ -46,10 +46,12 @@ def bill_total_return(yield_pct: pd.Series) -> pd.Series:
 
 def tips_total_return(
     nominal_yield_pct: pd.Series, cpi: pd.Series, maturity_years: float, expected_inflation_months: int,
+    price_beta: float = 1.0,
 ) -> pd.Series:
     """Synthetic TIPS total return: nominal par-bond return with breakeven inflation held stable.
 
-    Price changes follow the nominal yield (real and nominal yield changes are assumed equal),
+    Price changes follow the nominal yield scaled by ``price_beta`` (real yield changes are
+    smaller than nominal ones; beta is calibrated on the live TIP ETF),
     the coupon accrues in real terms (nominal carry minus expected inflation, the trailing
     ``expected_inflation_months`` CPI trend) and realised CPI inflation is added each month.
     The paper does not give the construction of its pre-2003 TIP series.
@@ -59,7 +61,8 @@ def tips_total_return(
     monthly_inflation = cpi.pct_change(fill_method=None).reindex(nominal.index)
     n = expected_inflation_months
     expected = ((cpi / cpi.shift(n)) ** (1.0 / n) - 1.0).reindex(nominal.index)
-    return nominal - expected + monthly_inflation
+    carry = nominal_yield_pct.shift(1) / 100.0 / 12.0
+    return price_beta * (nominal - carry) + carry - expected + monthly_inflation
 
 
 def level_returns(levels: pd.Series) -> pd.Series:
@@ -176,8 +179,11 @@ def proxy_returns(
     if asset == "BIL":
         return bill_total_return(yahoo["^IRX"]), "rolling 13-week T-bill (^IRX yield)"
     if asset == "TIP":
-        return (tips_total_return(y10, cpi, config.MATURITY_TIP, config.EXPECTED_INFLATION_MONTHS),
-                "synthetic TIPS: 7.5y nominal par bond - trailing CPI trend + CPI")
+        return (splice_returns(fund("VIPSX"),
+                               tips_total_return(y10, cpi, config.MATURITY_TIP, config.EXPECTED_INFLATION_MONTHS,
+                                                 config.TIPS_PRICE_BETA)),
+                "Vanguard Inflation-Protected Securities fund (2000-), synthetic TIPS before: "
+                "scaled 7.5y nominal par-bond price change + real carry + CPI")
     if asset in ("SCZ", "REM"):
         return pd.Series(dtype=float), "no pre-inception proxy available"
     raise KeyError(f"unknown asset {asset}")

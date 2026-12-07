@@ -1,19 +1,19 @@
 strategy,period,metric,replicated,paper,verdict
-fig14_no_canary,FS,R,0.1018196095888606,0.113,reproduced
-fig14_no_canary,FS,D,0.2516122811203295,0.252,reproduced
-fig14_no_canary,FS,V,0.12001443577033413,0.122,reproduced
+fig14_no_canary,FS,R,0.10181961669003892,0.113,reproduced
+fig14_no_canary,FS,D,0.2516126332344064,0.252,reproduced
+fig14_no_canary,FS,V,0.12001446012882652,0.122,reproduced
 fig14_no_canary,FS,K25,0.0,0.0,reproduced
-fig14_no_canary,FS,UPI,0.8427343684140235,1.03,partially reproduced
-fig14_no_canary,FS,SR,0.5097457116159887,0.56,reproduced
+fig14_no_canary,FS,UPI,0.8427341532423702,1.03,partially reproduced
+fig14_no_canary,FS,SR,0.5097456846089675,0.56,reproduced
 fig14_no_canary,FS,CF,0.2272,0.20800000000000002,reproduced
 fig14_no_canary,FS,TOver,1.423076923076923,1.4,reproduced
 fig14_no_canary,FS,TrM,1.423076923076923,1.4,reproduced
-fig14_no_canary,P32,R,0.1024318954903074,0.121,partially reproduced
-fig14_no_canary,P32,D,0.2516122811203295,0.252,reproduced
-fig14_no_canary,P32,V,0.1287326715236955,0.131,reproduced
+fig14_no_canary,P32,R,0.1024319070361348,0.121,partially reproduced
+fig14_no_canary,P32,D,0.2516126332344064,0.252,reproduced
+fig14_no_canary,P32,V,0.12873270844638385,0.131,reproduced
 fig14_no_canary,P32,K25,0.0,0.0,reproduced
-fig14_no_canary,P32,UPI,0.4812114091562522,0.75,partially reproduced
-fig14_no_canary,P32,SR,0.3312822940180389,0.42,partially reproduced
+fig14_no_canary,P32,UPI,0.48121132523680177,0.75,partially reproduced
+fig14_no_canary,P32,SR,0.3312823148223752,0.42,partially reproduced
 fig14_no_canary,P32,CF,0.2571428571428571,0.226,partially reproduced
 fig14_no_canary,R20,R,0.1008406593947242,0.1,reproduced
 fig14_no_canary,R20,D,0.16382794775635223,0.166,reproduced

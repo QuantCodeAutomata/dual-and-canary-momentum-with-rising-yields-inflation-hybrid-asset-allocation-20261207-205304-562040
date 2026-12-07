@@ -1,27 +1,27 @@
 strategy,period,metric,replicated,paper,verdict
-fig11_haa_4,FS,R,0.1143272343724655,0.145,partially reproduced
-fig11_haa_4,FS,D,0.1436498564043689,0.13699999999999998,reproduced
-fig11_haa_4,FS,V,0.09596793171763536,0.099,reproduced
-fig11_haa_4,FS,K25,0.06824028563434623,0.091,partially reproduced
-fig11_haa_4,FS,UPI,2.009784821288795,3.04,partially reproduced
-fig11_haa_4,FS,SR,0.7281562103715834,1.02,partially reproduced
-fig11_haa_4,FS,CF,0.2072,0.17600000000000002,partially reproduced
-fig11_haa_4,FS,TOver,2.934060958039512,2.67,reproduced
-fig11_haa_4,FS,TrM,4.038461538461538,4.3,reproduced
-fig11_haa_4,P32,R,0.12687711464972895,0.171,partially reproduced
-fig11_haa_4,P32,D,0.1436498564043689,0.13699999999999998,reproduced
-fig11_haa_4,P32,V,0.09661326179652009,0.099,reproduced
-fig11_haa_4,P32,K25,0.07573112908471104,0.107,partially reproduced
-fig11_haa_4,P32,UPI,1.9785197938525327,3.87,partially reproduced
-fig11_haa_4,P32,SR,0.6317465697694901,1.06,partially reproduced
-fig11_haa_4,P32,CF,0.15974025974025974,0.126,partially reproduced
-fig11_haa_4,R20,R,0.09453749167331527,0.10400000000000001,reproduced
-fig11_haa_4,R20,D,0.11957274842731169,0.121,reproduced
-fig11_haa_4,R20,V,0.09489079543610193,0.098,reproduced
-fig11_haa_4,R20,K25,0.06482324890529284,0.071,reproduced
-fig11_haa_4,R20,UPI,2.0751331565902023,2.27,reproduced
-fig11_haa_4,R20,SR,0.8855540000328883,0.94,reproduced
-fig11_haa_4,R20,CF,0.2842323651452282,0.255,partially reproduced
+fig11_haa_4,FS,R,0.12221243908792201,0.145,partially reproduced
+fig11_haa_4,FS,D,0.14364993779851998,0.13699999999999998,reproduced
+fig11_haa_4,FS,V,0.09976750647557923,0.099,reproduced
+fig11_haa_4,FS,K25,0.07294681201119832,0.091,partially reproduced
+fig11_haa_4,FS,UPI,2.1159361900285605,3.04,partially reproduced
+fig11_haa_4,FS,SR,0.77542582070154,1.02,partially reproduced
+fig11_haa_4,FS,CF,0.1624,0.17600000000000002,reproduced
+fig11_haa_4,FS,TOver,2.628905364626039,2.67,reproduced
+fig11_haa_4,FS,TrM,3.8269230769230766,4.3,partially reproduced
+fig11_haa_4,P32,R,0.13507724971759405,0.171,partially reproduced
+fig11_haa_4,P32,D,0.14364993779851998,0.13699999999999998,reproduced
+fig11_haa_4,P32,V,0.10204857736034952,0.099,reproduced
+fig11_haa_4,P32,K25,0.08062562874676167,0.107,partially reproduced
+fig11_haa_4,P32,UPI,2.0079508634157706,3.87,partially reproduced
+fig11_haa_4,P32,SR,0.675071051410232,1.06,partially reproduced
+fig11_haa_4,P32,CF,0.10519480519480519,0.126,partially reproduced
+fig11_haa_4,R20,R,0.10193133448681047,0.10400000000000001,reproduced
+fig11_haa_4,R20,D,0.1195727484273118,0.121,reproduced
+fig11_haa_4,R20,V,0.09596626125232514,0.098,reproduced
+fig11_haa_4,R20,K25,0.06989312017628083,0.071,reproduced
+fig11_haa_4,R20,UPI,2.2682514238110136,2.27,reproduced
+fig11_haa_4,R20,SR,0.947394591402129,0.94,reproduced
+fig11_haa_4,R20,CF,0.2551867219917012,0.255,reproduced
 fig11_haa_4,R10,R,0.07482238501277494,0.07400000000000001,reproduced
 fig11_haa_4,R10,D,0.08967727728055475,0.092,reproduced
 fig11_haa_4,R10,V,0.0835173295787439,0.085,reproduced

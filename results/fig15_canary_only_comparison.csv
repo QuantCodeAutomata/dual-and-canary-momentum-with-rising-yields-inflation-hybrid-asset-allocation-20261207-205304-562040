@@ -1,27 +1,27 @@
 strategy,period,metric,replicated,paper,verdict
-fig15_canary_only,FS,R,0.11136808005190324,0.126,partially reproduced
-fig15_canary_only,FS,D,0.42342913154509665,0.447,reproduced
-fig15_canary_only,FS,V,0.13533232324606007,0.135,reproduced
+fig15_canary_only,FS,R,0.11727594661273733,0.126,reproduced
+fig15_canary_only,FS,D,0.431266170055871,0.447,reproduced
+fig15_canary_only,FS,V,0.13877679424711697,0.135,reproduced
 fig15_canary_only,FS,K25,0.0,0.0,reproduced
-fig15_canary_only,FS,UPI,0.658552771085336,0.8,partially reproduced
-fig15_canary_only,FS,SR,0.529883250193736,0.6,partially reproduced
-fig15_canary_only,FS,CF,0.1712,0.134,partially reproduced
-fig15_canary_only,FS,TOver,1.423076923076923,1.0,partially reproduced
-fig15_canary_only,FS,TrM,1.423076923076923,1.0,partially reproduced
-fig15_canary_only,P32,R,0.10444112189529542,0.124,partially reproduced
-fig15_canary_only,P32,D,0.42342913154509665,0.447,reproduced
-fig15_canary_only,P32,V,0.14462388770755658,0.145,reproduced
+fig15_canary_only,FS,UPI,0.7022801479168274,0.8,partially reproduced
+fig15_canary_only,FS,SR,0.5586667341986952,0.6,reproduced
+fig15_canary_only,FS,CF,0.1248,0.134,reproduced
+fig15_canary_only,FS,TOver,1.0,1.0,reproduced
+fig15_canary_only,FS,TrM,1.0,1.0,reproduced
+fig15_canary_only,P32,R,0.11207586236941336,0.124,reproduced
+fig15_canary_only,P32,D,0.431266170055871,0.447,reproduced
+fig15_canary_only,P32,V,0.14947957494502853,0.145,reproduced
 fig15_canary_only,P32,K25,0.0,0.0,reproduced
-fig15_canary_only,P32,UPI,0.3891031123434408,0.6,partially reproduced
-fig15_canary_only,P32,SR,0.32133501817735594,0.4,partially reproduced
-fig15_canary_only,P32,CF,0.12467532467532468,0.081,not reproduced
-fig15_canary_only,R20,R,0.12254169255921554,0.127,reproduced
+fig15_canary_only,P32,UPI,0.44363817067346484,0.6,partially reproduced
+fig15_canary_only,P32,SR,0.3621260261319605,0.4,reproduced
+fig15_canary_only,P32,CF,0.06753246753246753,0.081,partially reproduced
+fig15_canary_only,R20,R,0.12564670528503852,0.127,reproduced
 fig15_canary_only,R20,D,0.24220046609751533,0.423,partially reproduced
-fig15_canary_only,R20,V,0.11922317417619356,0.11900000000000001,reproduced
-fig15_canary_only,R20,K25,0.007414816242026133,0.0,not reproduced
-fig15_canary_only,R20,UPI,2.111660932100531,1.04,not reproduced
-fig15_canary_only,R20,SR,0.9401738446608162,0.97,reproduced
-fig15_canary_only,R20,CF,0.24481327800829875,0.22,partially reproduced
+fig15_canary_only,R20,V,0.11996691008481664,0.11900000000000001,reproduced
+fig15_canary_only,R20,K25,0.007602695961249079,0.0,not reproduced
+fig15_canary_only,R20,UPI,2.169474562227055,1.04,not reproduced
+fig15_canary_only,R20,SR,0.9583412016055022,0.97,reproduced
+fig15_canary_only,R20,CF,0.2157676348547718,0.22,reproduced
 fig15_canary_only,R10,R,0.13571029326498274,0.133,reproduced
 fig15_canary_only,R10,D,0.19447683944468397,0.19399999999999998,reproduced
 fig15_canary_only,R10,V,0.1095413351312385,0.11,reproduced
