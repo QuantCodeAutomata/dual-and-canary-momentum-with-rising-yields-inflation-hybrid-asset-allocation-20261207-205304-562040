@@ -1,3 +1,3 @@
-asset,live_first,first_month,proxy,live_source
-BIL,2007-05,1960-01,rolling 13-week T-bill (^IRX yield),dataloader
-TIP,2003-12,1962-01,"Vanguard Inflation-Protected Securities fund (2000-), synthetic TIPS before: scaled 7.5y nominal par-bond price change + real carry + CPI",yahoo
+asset,live_first,first_month,proxy,live_source,dataloader_data_source
+BIL,2007-05,1960-01,rolling 13-week T-bill (^IRX yield),dataloader,yahoo
+TIP,2003-12,1962-01,"Vanguard Inflation-Protected Securities fund (2000-), synthetic TIPS before: scaled 7.5y nominal par-bond price change + real carry + CPI",yahoo,massive

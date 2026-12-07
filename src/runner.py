@@ -37,8 +37,10 @@ def save_strategy(name: str, run: dict, results_dir: Path = RESULTS_DIR) -> pd.D
 
 
 def save_panel_meta(meta: dict, filename: str, results_dir: Path = RESULTS_DIR) -> None:
-    """Per-asset table of the first live month, first month with proxy history, proxy and live source."""
+    """Per-asset table of the first live month, first month with proxy history, proxy, live source and Dataloader ``data_source``."""
     table = pd.DataFrame(meta["assets"]).T
+    sources = {d["ticker"]: d.get("data_source") for d in meta["ticker_details"]}
+    table["dataloader_data_source"] = pd.Series(sources)
     table.to_csv(results_dir / filename, index_label="asset")
 
 
